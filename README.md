@@ -1,5 +1,7 @@
 # Pandas Data Processing Skill
 
+English | [简体中文](README_CN.md)
+
 A comprehensive skill for pandas-based data manipulation, cleaning, analysis, and transformation.
 
 ## Features

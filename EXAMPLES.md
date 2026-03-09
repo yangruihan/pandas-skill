@@ -1,6 +1,8 @@
-# Pandas Skill 使用示例
+# Pandas Skill Usage Examples
 
-## 示例1: 完整的数据清洗流程
+English | [简体中文](EXAMPLES_CN.md)
+
+## Example 1: Complete Data Cleaning Workflow
 
 假设你有一个包含销售数据的CSV文件 `sales_data.csv`，包含缺失值、重复行和异常值。
 
